@@ -200,4 +200,4 @@ renv::restore()
 
 **Note：** https://note.com/crisp_beetle8875
 
-**GitHub：** https://github.com/（GitHubユーザー名）/r-japan-social-data
+**GitHub：** https://github.com/KaomojiAA/r-japan-social-data
