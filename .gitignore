@@ -1,0 +1,35 @@
+
+# RStudioの設定・履歴ファイル
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# RStudioの一時ファイル
+*.Rproj
+
+# OSが生成するファイル
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 一時ファイル・バックアップ
+*.tmp
+*.bak
+*.swp
+*~
+
+# Rのチェック・ビルド関連
+.Rcheck/
+.Rbuildignore
+
+# renvのローカルライブラリ
+renv/library/
+renv/staging/
+
+# 一時的なキャッシュ
+.quarto/
+_freeze/
+
+# 一時的なログファイル
+*.log
