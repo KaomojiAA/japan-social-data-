@@ -1,5 +1,7 @@
 # Japan Social Data Analysis
-
+![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+![Status](https://img.shields.io/badge/Status-In%20Progress-orange?style=flat)
 ## 概要
 
 Rを使って、日本の公的統計・社会データを分析するプロジェクトです。
